@@ -64,4 +64,4 @@ Power BI Desktop, Power Query, DAX, Excel e Power BI Project (PBIP/PBIR).
 
 Todos os registros, pessoas, protocolos e resultados são fictícios. Os nomes dos municípios são referências geográficas reais de Sergipe. O painel não representa o desempenho de nenhuma organização e não possui conexões com fontes corporativas.
 
-A versão demonstrativa não inclui o modelo original nem informações internas. A geometria do mapa foi reaproveitada como referência geográfica; sua procedência e licença precisam ser confirmadas antes de publicação pública.
+A versão demonstrativa não inclui o modelo original nem informações internas. 
