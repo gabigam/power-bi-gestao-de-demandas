@@ -1,0 +1,11 @@
+{
+  "data_referencia": "2026-12-30",
+  "total": 420,
+  "status": {
+    "EXECUTADA": 291,
+    "CANCELADA": 21,
+    "PENDENTE": 108
+  },
+  "em_atraso": 101,
+  "taxa_execucao": 0.6928571428571428
+}
