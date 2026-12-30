@@ -8,7 +8,7 @@ O projeto reúne minha experiência em Responsabilidade Social e meu interesse p
 
 A página inicial apresenta os principais indicadores de acompanhamento, a evolução mensal, a distribuição por status, os motivos mais recorrentes e o volume por regional.
 
-![Visão geral do painel no Power BI](imagens/visao_geral.webp)
+![Visão geral do painel no Power BI](imagens/visao_geral.png)
 
 ## Detalhamento das demandas
 
